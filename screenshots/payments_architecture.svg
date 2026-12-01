@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="430" viewBox="0 0 1400 430">
+<rect width="1400" height="430" fill="#f4f7fb" rx="20"/>
+<text x="45" y="53" font-family="Arial" font-size="28" font-weight="700" fill="#12233f">AWS Payments Event-Time Lakehouse</text>
+<text x="45" y="82" font-family="Arial" font-size="15" fill="#5b6c82">Replayable event batches • transaction versioning • late-arrival visibility • merchant analytics</text>
+<rect x="45" y="120" width="205" height="170" rx="16" fill="#ffffff" stroke="#d6dfeb" stroke-width="2"/>
+<rect x="45" y="120" width="205" height="8" rx="4" fill="#4d83c7"/>
+<text x="63" y="162" font-family="Arial" font-size="19" font-weight="700" fill="#12233f">Event Landing</text>
+<text x="63" y="197" font-family="Arial" font-size="14" fill="#45566f">JSON event feeds</text>
+<text x="63" y="221" font-family="Arial" font-size="14" fill="#45566f">Batch/run identity</text>
+<text x="63" y="245" font-family="Arial" font-size="14" fill="#45566f">Source event time</text><path d="M 254 205 L 265 205 l -8 -6 m 8 6 l -8 6" stroke="#8294ad" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="272" y="120" width="205" height="170" rx="16" fill="#ffffff" stroke="#d6dfeb" stroke-width="2"/>
+<rect x="272" y="120" width="205" height="8" rx="4" fill="#8c9cc1"/>
+<text x="290" y="162" font-family="Arial" font-size="19" font-weight="700" fill="#12233f">S3 Bronze</text>
+<text x="290" y="197" font-family="Arial" font-size="14" fill="#45566f">Immutable raw events</text>
+<text x="290" y="221" font-family="Arial" font-size="14" fill="#45566f">Versioned bucket</text>
+<text x="290" y="245" font-family="Arial" font-size="14" fill="#45566f">Replay by run</text><path d="M 481 205 L 492 205 l -8 -6 m 8 6 l -8 6" stroke="#8294ad" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="499" y="120" width="205" height="170" rx="16" fill="#ffffff" stroke="#d6dfeb" stroke-width="2"/>
+<rect x="499" y="120" width="205" height="8" rx="4" fill="#8b75c9"/>
+<text x="517" y="162" font-family="Arial" font-size="19" font-weight="700" fill="#12233f">Glue / Silver</text>
+<text x="517" y="197" font-family="Arial" font-size="14" fill="#45566f">Spark + validation</text>
+<text x="517" y="221" font-family="Arial" font-size="14" fill="#45566f">Event dedupe + state</text>
+<text x="517" y="245" font-family="Arial" font-size="14" fill="#45566f">Quarantine + late flags</text><path d="M 708 205 L 719 205 l -8 -6 m 8 6 l -8 6" stroke="#8294ad" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="726" y="120" width="205" height="170" rx="16" fill="#ffffff" stroke="#d6dfeb" stroke-width="2"/>
+<rect x="726" y="120" width="205" height="8" rx="4" fill="#399b83"/>
+<text x="744" y="162" font-family="Arial" font-size="19" font-weight="700" fill="#12233f">Enrichment</text>
+<text x="744" y="197" font-family="Arial" font-size="14" fill="#45566f">Chargeback joins</text>
+<text x="744" y="221" font-family="Arial" font-size="14" fill="#45566f">Transaction facts</text>
+<text x="744" y="245" font-family="Arial" font-size="14" fill="#45566f">Watermark metadata</text><path d="M 935 205 L 946 205 l -8 -6 m 8 6 l -8 6" stroke="#8294ad" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="953" y="120" width="205" height="170" rx="16" fill="#ffffff" stroke="#d6dfeb" stroke-width="2"/>
+<rect x="953" y="120" width="205" height="8" rx="4" fill="#d29b45"/>
+<text x="971" y="162" font-family="Arial" font-size="19" font-weight="700" fill="#12233f">Gold + Ops</text>
+<text x="971" y="197" font-family="Arial" font-size="14" fill="#45566f">Daily merchant KPIs</text>
+<text x="971" y="221" font-family="Arial" font-size="14" fill="#45566f">Glue Catalog / Athena</text>
+<text x="971" y="245" font-family="Arial" font-size="14" fill="#45566f">CloudWatch metrics</text>
+<rect x="45" y="328" width="1310" height="60" rx="12" fill="#eaf0f7"/>
+<text x="68" y="364" font-family="Arial" font-size="15" font-weight="600" fill="#30445f">Control plane: Terraform • scoped Glue IAM • S3 encryption + versioning • CloudWatch logs</text>
+</svg>

@@ -1,0 +1,1 @@
+"""Payments lakehouse reference pipeline."""
